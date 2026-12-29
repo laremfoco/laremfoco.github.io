@@ -1,18 +1,210 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lar em Foco</title>
-<meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="favicon-32.png">
-<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Inter,system-ui,Roboto,sans-serif;background:#0b0e11;color:#eaecef;text-align:center;padding:24px;box-sizing:border-box}img{width:84px;height:84px}h1{font-size:28px;margin:18px 0 8px}p{color:#9aa1ab;margin:6px 0}</style>
+<title>Lar em Foco: app grátis para organizar as contas da casa</title>
+<meta name="description" content="App grátis e sem anúncios para organizar contas, gastos e investimentos da casa, no computador e no celular. Seus dados ficam com você: no seu aparelho e, se quiser, no seu Google Drive.">
+<link rel="canonical" href="https://applaremfoco.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lar em Foco">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://applaremfoco.com.br/">
+<meta property="og:title" content="Lar em Foco — as contas da casa num lugar só">
+<meta property="og:description" content="App grátis e sem anúncios para organizar contas, gastos e investimentos da casa.">
+<meta property="og:image" content="https://applaremfoco.com.br/img/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lar em Foco: as contas da casa num lugar só. Grátis, sem anúncios e privado.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0e11">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="img/icone.svg" alt="">Lar em Foco</a>
+  <nav class="links">
+    <a href="#recursos" class="hide-sm">Recursos</a>
+    <a href="#baixar">Baixar</a>
+    <a href="privacidade.html">Privacidade</a>
+    <a href="termos.html" class="hide-sm">Termos</a>
+  </nav>
+</div></header>
+
 <main>
-<img src="icone.svg" alt="">
-<h1>Lar em Foco</h1>
-<p>Site em preparação. Volte em breve.</p>
+<section class="hero"><div class="wrap">
+  <div>
+    <img class="hero-logo" src="img/icone.svg" alt="Ícone do Lar em Foco">
+    <h1>As contas da casa,<br><span>num lugar só.</span></h1>
+    <p class="lead">Gastos, contas fixas, cartões e investimentos no computador e no celular. Grátis, sem anúncios, e com os seus dados na sua mão.</p>
+    <div class="cta">
+      <a class="btn gold" href="#baixar">Baixar o app</a>
+      <a class="btn" href="privacidade.html">Como cuidamos dos seus dados</a>
+      <button class="btn" type="button" id="shareBtn" aria-expanded="false" aria-controls="shareMenu"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Indicar para um amigo</button>
+      <div id="shareMenu" class="share-menu" hidden><b>Mande para quem pode gostar</b><p id="shareMsg">Uso o Lar em Foco para organizar as contas de casa. É grátis e não tem anúncio: https://applaremfoco.com.br</p><div class="cta"><a class="btn gold" href="https://wa.me/?text=Uso%20o%20Lar%20em%20Foco%20para%20organizar%20as%20contas%20de%20casa.%20%C3%89%20gr%C3%A1tis%20e%20n%C3%A3o%20tem%20an%C3%BAncio%3A%20https%3A%2F%2Fapplaremfoco.com.br" target="_blank" rel="noopener noreferrer">Enviar pelo WhatsApp</a><button class="btn" type="button" data-v="https://applaremfoco.com.br">Copiar link</button></div></div>
+    </div>
+  </div>
+  <div class="phones">
+    <img class="phone" src="img/inicio.jpg" alt="Tela de início do app com entradas, saídas, saldo e sobra prevista do mês" width="540" height="1169">
+    <img class="phone" src="img/painel.jpg" alt="Painel com gráfico de entradas e saídas dos últimos meses" width="540" height="1169" loading="lazy">
+  </div>
+</div></section>
+
+<section id="recursos" class="alt"><div class="wrap">
+  <h2>O que dá para fazer</h2>
+  <p class="sub">Tudo o que você precisa para saber para onde vai o dinheiro da casa.</p>
+  <div class="grid">
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+      <h3>Lançamentos e categorias</h3><p>Entradas e saídas do mês, com gastos por categoria e limites de orçamento.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></div>
+      <h3>Contas fixas</h3><p>Aluguel, luz e internet aparecem sozinhas todo mês, com aviso antes de vencer.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+      <h3>Cartões de crédito</h3><p>Compras parceladas entram na fatura certa de cada mês. Sem número de cartão: só o nome e os dias.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+      <h3>Painel</h3><p>Gráficos do período, gastos essenciais e não essenciais e um resumo do mês.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+      <h3>Investimentos</h3><p>Simulador do Tesouro Direto, com as taxas atualizadas automaticamente.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+      <h3>Câmbio</h3><p>Conversor e cotações do dia, direto do Banco Central.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="10" rx="1.5"/><rect x="17" y="8" width="5" height="10" rx="1"/><path d="M6 18h6"/></svg></div>
+      <h3>Computador e celular juntos</h3><p>Sincronização pela sua conta Google, com criptografia por senha.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/><path d="M3 3l18 18"/></svg></div>
+      <h3>Funciona sem internet</h3><p>A internet só é usada para sincronizar e atualizar taxas e cotações.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M10 15h4v3h-4zM8 21h8"/></svg></div>
+      <h3>Conquistas</h3><p>Emblemas para os primeiros passos, a constância e a economia do mês, e uma primeira semana guiada para conhecer o app.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+      <h3>Notificações</h3><p>Contas a vencer, limites apertando, conquistas e o resumo do mês, juntos num sino só.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><rect x="8" y="6" width="8" height="5" rx="1.2"/><path d="M8 15h3M13 15h3"/></svg></div>
+      <h3>Widgets no Android</h3><p>Saldo, contas a vencer, limites e cotações na tela inicial, com tamanho ajustável e opção de esconder os valores.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+      <h3>Bloqueio e modo discreto</h3><p>Digital ou PIN para abrir o app no celular, e um toque para esconder os valores na tela.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Um olhar por dentro</h2>
+  <p class="sub">O mesmo app no computador e no celular.</p>
+  <div class="gallery">
+    <figure><img src="img/inicio.jpg" alt="Tela de início com o resumo do mês" loading="lazy" width="540" height="1169"><figcaption>Início</figcaption></figure>
+    <figure><img src="img/lancamentos.jpg" alt="Lista de lançamentos do mês" loading="lazy" width="540" height="1169"><figcaption>Lançamentos</figcaption></figure>
+    <figure><img src="img/painel.jpg" alt="Gráficos do painel" loading="lazy" width="540" height="1169"><figcaption>Painel</figcaption></figure>
+    <figure><img src="img/investir.jpg" alt="Simulador do Tesouro Direto" loading="lazy" width="540" height="1169"><figcaption>Investimentos</figcaption></figure>
+    <figure><img src="img/cambio.jpg" alt="Conversor e cotações do dia" loading="lazy" width="540" height="1169"><figcaption>Câmbio</figcaption></figure>
+    <figure><img src="img/conquistas.jpg" alt="Página de conquistas com emblemas" loading="lazy" width="540" height="1169"><figcaption>Conquistas</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap narrow">
+  <div class="privacy">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+    <div>
+      <h2>Seus dados são seus</h2>
+      <p style="margin:0;color:var(--muted)">O Lar em Foco não tem servidor e não vê os seus dados. Eles ficam no seu aparelho e, se você quiser, numa área do seu Google Drive que só o app acessa, protegida pela sua senha. Sem anúncios e sem rastreamento. <a href="privacidade.html">Leia a política de privacidade</a> e os <a href="termos.html">termos de uso</a>.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="baixar"><div class="wrap">
+  <h2>Baixar</h2>
+  <p class="sub">Grátis para Windows e Android.</p>
+  <p class="sub" style="font-size:.92em">O Lar em Foco se chamava Lar em Conta. É o mesmo app: quem já usa recebe a atualização normalmente e continua com todos os dados.</p>
+  <div class="grid">
+    <div class="card dl">
+      <h3>Download direto</h3>
+      <p>Baixe o instalador agora, direto deste site.</p>
+      <div class="dlbtns">
+        <a class="btn gold" id="dlWin" href="https://github.com/laremfoco/laremfoco.github.io/releases/latest" data-os="win">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+          <span>Baixar para Windows<small id="dlWinInfo">instalador .exe</small></span></a>
+        <a class="btn gold" id="dlApk" href="https://github.com/laremfoco/laremfoco.github.io/releases/latest" data-os="android">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M7 9h10v8a1 1 0 0 1-1 1h-1v3h-2v-3h-2v3H9v-3H8a1 1 0 0 1-1-1zM5 9h1v7H5a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1zm13 0h1a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-1zM7.5 8a4.5 4.5 0 0 1 9 0zM9.5 4.8 8.6 3.3l.5-.3.9 1.5zm5 0 .9-1.5.5.3-.9 1.5zM10 6.2a.6.6 0 1 0 0 .1zm4 0a.6.6 0 1 0 0 .1z"/></svg>
+          <span>Baixar para Android<small id="dlApkInfo">arquivo .apk</small></span></a>
+      </div>
+      <p class="dlcount" id="dlCount" hidden></p>
+      <p class="note"><strong>Windows:</strong> se aparecer um aviso azul de segurança, clique em "Mais informações" e depois em "Executar assim mesmo". O aviso aparece porque o instalador ainda não tem certificado pago.</p>
+      <p class="note"><strong>Android:</strong> ao abrir o arquivo, o celular pode pedir para permitir a instalação desta fonte. Depois de instalar, pode desligar essa permissão de novo.</p>
+      <p class="note">Baixe sempre por este site. <a href="https://github.com/laremfoco/laremfoco.github.io/releases">Ver todas as versões</a></p>
+    </div>
+    <div class="card">
+      <h3>Windows</h3>
+      <p>Pela Microsoft Store, com atualizações automáticas.</p>
+      <div class="cta" style="margin-top:14px"><a class="btn" aria-disabled="true">Microsoft Store <small>em breve</small></a></div>
+    </div>
+    <div class="card">
+      <h3>Android</h3>
+      <p>Pela Google Play, com atualizações automáticas.</p>
+      <div class="cta" style="margin-top:14px"><a class="btn" aria-disabled="true">Google Play <small>em breve</small></a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap narrow">
+  <h2>Apoie</h2>
+  <p style="color:var(--muted);margin:0">O Lar em Foco é feito por uma pessoa, no tempo livre. Se ele ajuda você, uma contribuição pelo Pix ajuda a manter as atualizações. É totalmente opcional.</p>
+  <div class="pixbox">
+    <img class="pixqr" src="img/pix-qr.svg" alt="QR Code do Pix do Lar em Foco" width="200" height="200">
+    <div>
+      <p style="margin:0 0 6px;color:var(--muted)">Aponte a câmera do app do seu banco para o QR Code, ou copie o código:</p>
+      <div class="pix">
+        <button class="btn gold" type="button" id="pixCode" data-v="00020126580014br.gov.bcb.pix01363b99b8ed-02fb-449d-8908-87c0ae5255755204000053039865802BR5919Jeferson A da Silva6007IPAUSSU62070503***63049C53">Copiar Pix copia e cola</button>
+        <button class="btn" type="button" id="pixCopy" data-v="3b99b8ed-02fb-449d-8908-87c0ae525575">Copiar chave Pix</button>
+      </div>
+      <p class="note">Chave aleatória: <code>3b99b8ed-02fb-449d-8908-87c0ae525575</code> · Recebedor: Jeferson A. da Silva · Ipaussu (SP). O valor você escolhe no app do banco.</p>
+    </div>
+  </div>
+</div></section>
 </main>
+
+<footer><div class="wrap">
+  <span>© 2026 Lar em Foco · <a href="mailto:contato.laremconta@gmail.com">contato.laremconta@gmail.com</a></span>
+  <span><a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos de uso</a></span>
+</div></footer>
+<script>
+document.querySelectorAll("[data-v]").forEach(function(b){var t=b.textContent;b.addEventListener("click",function(){
+  var v=b.getAttribute("data-v");function ok(){b.textContent="Copiado!";setTimeout(function(){b.textContent=t},2000)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(ok,function(){prompt("Copie:",v)})}else{prompt("Copie:",v)}})});
+
+(function(){
+  var api="https://api.github.com/repos/laremfoco/laremfoco.github.io/releases/latest";
+  function mb(n){return (n/1048576).toLocaleString("pt-BR",{maximumFractionDigits:n<10485760?1:0})+" MB";}
+  var ua=navigator.userAgent||""; var isAndroid=/Android/i.test(ua), isWin=/Windows/i.test(ua)&&!isAndroid;
+  var w=document.getElementById("dlWin"), a=document.getElementById("dlApk");
+  if(isAndroid&&w&&a){ w.classList.remove("gold"); a.parentNode.insertBefore(a,w); }
+  else if(isWin&&a){ a.classList.remove("gold"); }
+  if(!window.fetch) return;
+  fetch(api,{headers:{"Accept":"application/vnd.github+json"}}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(rel){
+    var v=(rel.tag_name||"").replace(/^v/,""); (rel.assets||[]).forEach(function(x){
+      var n=(x.name||"").toLowerCase();
+      if(/\.exe$/.test(n)&&w){ w.href=x.browser_download_url; w.setAttribute("download",""); document.getElementById("dlWinInfo").textContent="versão "+v+" · "+mb(x.size); }
+      if(/\.apk$/.test(n)&&a){ a.href=x.browser_download_url; a.setAttribute("download",""); document.getElementById("dlApkInfo").textContent="versão "+v+" · "+mb(x.size); }
+    });
+  }).catch(function(){});
+  /* contador de downloads: soma .exe e .apk de todas as versões; só aparece a partir de 100 */
+  var MIN=100, cEl=document.getElementById("dlCount");
+  /* soma o repositório novo e o antigo (versões do tempo em que o app se chamava Lar em Conta) */
+  var REPOS=["laremfoco/laremfoco.github.io","laremconta/laremconta.github.io"];
+  Promise.all(REPOS.map(function(r){ return fetch("https://api.github.com/repos/"+r+"/releases?per_page=100",{headers:{"Accept":"application/vnd.github+json"}}).then(function(x){ return x.ok?x.json():[]; }).catch(function(){ return []; }); })).then(function(lists){
+    var t=0; lists.forEach(function(list){ (Array.isArray(list)?list:[]).forEach(function(rel){ (rel.assets||[]).forEach(function(x){ if(/\.(exe|apk)$/i.test(x.name||"")) t+=(+x.download_count||0); }); }); });
+    if(!cEl||t<MIN) return;
+    var shown=t<1000?Math.floor(t/10)*10:Math.floor(t/100)*100;
+    var txt=shown<1000?String(shown):(shown/1000).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mil";
+    cEl.innerHTML='<span class="dc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span><span><strong></strong><span class="dc-sub">Obrigado a todo mundo que está testando!</span></span>';
+    cEl.querySelector("strong").textContent="Mais de "+txt+" downloads"; cEl.hidden=false;
+  }).catch(function(){});
+})();
+
+(function(){
+  var b=document.getElementById("shareBtn"), m=document.getElementById("shareMenu"); if(!b||!m) return;
+  var txt="Uso o Lar em Foco para organizar as contas de casa. É grátis e não tem anúncio:", url="https://applaremfoco.com.br";
+  var mobile=/Android|iPhone|iPad/i.test(navigator.userAgent||"");
+  b.addEventListener("click",function(){
+    if(mobile&&navigator.share){ navigator.share({title:"Lar em Foco",text:txt,url:url}).catch(function(){}); return; }
+    m.hidden=!m.hidden; b.setAttribute("aria-expanded",String(!m.hidden));
+  });
+})();
+</script>
 </body>
 </html>
